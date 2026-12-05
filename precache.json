@@ -1,7 +1,9 @@
 {
-  "version": "5a38a17f0201",
+  "version": "e306479d1620",
   "archivos": [
     "assets/assets.json",
+    "assets/fonts/archivo-latin.woff2",
+    "assets/fonts/jetbrains-mono-latin.woff2",
     "assets/img/apple-touch-icon.png",
     "assets/img/favicon-32.png",
     "assets/img/favicon.svg",
@@ -9,6 +11,7 @@
     "assets/img/icono-512.png",
     "assets/img/icono-maskable-512.png",
     "assets/img/icono-maskable.svg",
+    "assets/img/red-puntos.svg",
     "assets/marca/logo-teclex-icono.png",
     "assets/marca/logo-teclex.png",
     "assets/marca/portada-gi-school.jpg",
@@ -19,6 +22,7 @@
     "css/efectos.css",
     "css/estilos.css",
     "css/fondo.css",
+    "css/iskonex.css",
     "css/juegos.css",
     "css/landing.css",
     "css/layout.css",

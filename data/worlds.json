@@ -8,8 +8,8 @@
       "nombre_en": "Home row",
       "emoji": "🏠",
       "color": [
-        "#8A70FA",
-        "#6C4CF5"
+        "#2F78FF",
+        "#084AF3"
       ],
       "descripcion": "Tus dedos llegan a casa: A S D F · J K L Ñ",
       "descripcion_en": "Your fingers come home: A S D F · J K L Ñ",
@@ -23,7 +23,7 @@
       "emoji": "🚀",
       "color": [
         "#4FB6FF",
-        "#6C4CF5"
+        "#084AF3"
       ],
       "descripcion": "Despega hacia Q W E R T Y U I O P",
       "descripcion_en": "Take off toward Q W E R T Y U I O P",
@@ -64,7 +64,7 @@
       "nombre_en": "Capitals and Shift",
       "emoji": "🏔️",
       "color": [
-        "#A794FF",
+        "#6FA6FF",
         "#4FB6FF"
       ],
       "descripcion": "Sube la montaña con Shift",
@@ -107,7 +107,7 @@
       "nombre_en": "Words and sentences",
       "emoji": "💬",
       "color": [
-        "#6C4CF5",
+        "#084AF3",
         "#FF8A7A"
       ],
       "descripcion": "Escribe ideas completas",
