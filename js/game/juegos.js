@@ -106,7 +106,7 @@ export function carrera({ zona, grado, vocab, alFin }) {
   const objetivoChars = Math.min(texto.length - 1, 150 + grado * 20);
   const vel = [0, 0, 5.5, 7.5, 10, 13, 16][grado] || 9; // PPM de los rivales (a su ritmo)
   const rivales = [{ n: 'Nova', v: vel * 0.8, p: 0, c: '#FF6B5B' }, { n: 'Orbi', v: vel, p: 0, c: '#3DDBB0' }, { n: 'Zeta', v: vel * 1.2, p: 0, c: '#FFD04A' }];
-  const pista = h('div', { class: 'carrera' }, [...rivales.map((r) => ({ ...r })), { n: tr('juego.tu'), jugador: true, c: '#8A70FA' }].map((c, i) => h('div', { class: 'carrera__carril', dataset: { i } },
+  const pista = h('div', { class: 'carrera' }, [...rivales.map((r) => ({ ...r })), { n: tr('juego.tu'), jugador: true, c: '#2F78FF' }].map((c, i) => h('div', { class: 'carrera__carril', dataset: { i } },
     h('span', { class: 'carrera__nombre' }, c.n), h('span', { class: 'carrera__cohete', style: { '--c': c.c } }, icono('rocket', { tam: 26 })), h('i', { class: 'carrera__meta' }))));
   const cohetes = [...pista.querySelectorAll('.carrera__cohete')];
   const dT = dato(tr('juego.tiempo'), '0:00'), dPos = dato(tr('juego.puesto'), '—');
@@ -390,12 +390,12 @@ export function ninja({ zona, grado, vocab, alFin }) {
 }
 
 export const JUEGOS = [
-  { id: 'carrera', get nombre() { return tr('juego.carrera.nombre'); }, icono: 'rocket', color: ['#8A70FA', '#4F6BFF'], get texto() { return tr('juego.carrera.texto'); }, crear: carrera },
+  { id: 'carrera', get nombre() { return tr('juego.carrera.nombre'); }, icono: 'rocket', color: ['#2F78FF', '#084AF3'], get texto() { return tr('juego.carrera.texto'); }, crear: carrera },
   { id: 'lluvia', get nombre() { return tr('juego.lluvia.nombre'); }, icono: 'sparkle', color: ['#4FB6FF', '#1E78C8'], get texto() { return tr('juego.lluvia.texto'); }, crear: lluvia },
   { id: 'rescate', get nombre() { return tr('juego.rescate.nombre'); }, icono: 'heart', color: ['#FF8A7A', '#E84F3F'], get texto() { return tr('juego.rescate.texto'); }, crear: rescate },
   { id: 'blanco', get nombre() { return tr('juego.blanco.nombre'); }, icono: 'target', color: ['#3DDBB0', '#0B8F6D'], get texto() { return tr('juego.blanco.texto'); }, crear: blanco },
   { id: 'duelo', get nombre() { return tr('juego.duelo.nombre'); }, icono: 'clock', color: ['#FFD04A', '#E39A00'], get texto() { return tr('juego.duelo.texto'); }, crear: duelo },
-  { id: 'jefe', get nombre() { return tr('juego.jefe.nombre'); }, icono: 'shield', color: ['#C026D3', '#7C3AED'], get texto() { return tr('juego.jefe.texto'); }, crear: jefe },
+  { id: 'jefe', get nombre() { return tr('juego.jefe.nombre'); }, icono: 'shield', color: ['#2646D3', '#3A69ED'], get texto() { return tr('juego.jefe.texto'); }, crear: jefe },
   { id: 'frenesi', get nombre() { return tr('juego.frenesi.nombre'); }, icono: 'flame', color: ['#FF9F1C', '#F15A24'], get texto() { return tr('juego.frenesi.texto'); }, crear: frenesi },
   { id: 'ninja', get nombre() { return tr('juego.ninja.nombre'); }, icono: 'star', color: ['#22C55E', '#15803D'], get texto() { return tr('juego.ninja.texto'); }, crear: ninja },
 ];

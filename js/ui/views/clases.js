@@ -34,7 +34,7 @@ export async function render({ query } = {}) {
       const lista = (campo, etq, sufijo) => h('ol', { class: 'rank' }, [...rank].sort((a, b) => (b[campo] || 0) - (a[campo] || 0)).slice(0, 5).map((r, i) =>
         h('li', { class: r.id === u.uid ? 'rank__yo' : '' }, h('span', { class: 'rank__pos' }, i + 1), avatar({ avatar: r.avatar }, { tam: 'sm' }), h('span', { class: 'rank__nombre' }, r.apodo), h('b', {}, `${r[campo] > 0 && campo === 'mejora' ? '+' : ''}${r[campo] || 0}${sufijo}`))));
       return h('section', { class: 'card clase-est' },
-        h('header', { class: 'clase-est__cab', style: { '--c': clase.color || '#6C4CF5' } },
+        h('header', { class: 'clase-est__cab', style: { '--c': clase.color || '#084AF3' } },
           h('div', {}, h('h2', {}, clase.nombre), h('small', { class: 'suave' }, `${t('grado.etq', { g: clase.grado })}${clase.grupo ? ` · ${clase.grupo}` : ''}`)),
           h('button', { class: 'btn btn--suave btn--sm', type: 'button', onclick: async () => { if (await confirmar({ titulo: t('cl.salirQ'), mensaje: t('cl.salirMsg'), si: t('cl.salirSi'), no: t('cl.quedarme'), peligro: true })) { await salirDeClase(insc); pintar(); } } }, t('cl.salirSi'))),
         h('div', { class: 'clase-est__reto' }, h('strong', {}, t('cl.reto')), h('span', { class: 'suave' }, t('cl.retoTexto', { a: total.toLocaleString(locale()), b: meta.toLocaleString(locale()) })),

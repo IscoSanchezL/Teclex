@@ -7,22 +7,22 @@
 [data-estilo="staff"] {
   --fuente-titulo: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --fuente-texto: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --violeta-50: #EEF2FF; --violeta-100: #E0E7FF; --violeta-200: #C7D2FE; --violeta-300: #A5B4FC;
-  --violeta-400: #818CF8; --violeta-500: #6366F1; --violeta-600: #4F46E5; --violeta-700: #4338CA;
+  --violeta-50: #EAF2FF; --violeta-100: #D6E6FF; --violeta-200: #ADCBFF; --violeta-300: #8FBBFF;
+  --violeta-400: #4D8DFF; --violeta-500: #084AF3; --violeta-600: #0638C4; --violeta-700: #052C9A;
   --fondo: #F4F5F7; --superficie: #FFFFFF; --superficie-2: #F1F5F9; --vidrio: #FFFFFF; --vidrio-borde: transparent;
   --borde: #E2E8F0; --texto: #0F172A; --texto-suave: #475569;
-  --primario: #4338CA; --primario-hover: #3730A3; --primario-tinta: #FFFFFF; --foco: #4338CA; --enlace: #4338CA;
+  --primario: #052C9A; --primario-hover: #03206E; --primario-tinta: #FFFFFF; --foco: #052C9A; --enlace: #052C9A;
   --ok: #16A34A; --ok-texto: #15803D; --ok-fondo: #DCFCE7; --mal: #DC2626; --mal-texto: #B91C1C; --mal-fondo: #FEE2E2;
   --aviso-fondo: #FEF3C7; --aviso-texto: #92400E;
   --r-sm: 6px; --r-md: 8px; --r-lg: 12px; --r-xl: 12px;
   --sombra-1: 0 1px 2px rgba(15, 23, 42, .05); --sombra-2: 0 1px 3px rgba(15, 23, 42, .07); --sombra-3: 0 8px 24px rgba(15, 23, 42, .12);
   --alto-boton: 2.4rem; --ancho-lateral: 248px; --ancho-max: 1240px; --interletra: 0;
-  --luz: rgba(67, 56, 202, .05);
+  --luz: rgba(56, 97, 202, .05);
 }
 [data-estilo="staff"][data-theme="dark"] {
   --fondo: #0B1120; --superficie: #111827; --superficie-2: #1B2536; --vidrio: #111827;
   --borde: #263244; --texto: #E5E7EB; --texto-suave: #94A3B8;
-  --primario: #818CF8; --primario-hover: #A5B4FC; --primario-tinta: #0B1020; --foco: #A5B4FC; --enlace: #A5B4FC;
+  --primario: #4D8DFF; --primario-hover: #8FBBFF; --primario-tinta: #0B1020; --foco: #8FBBFF; --enlace: #8FBBFF;
   --ok: #4ADE80; --ok-texto: #86EFAC; --ok-fondo: rgba(74, 222, 128, .14); --mal: #F87171; --mal-texto: #FCA5A5; --mal-fondo: rgba(248, 113, 113, .14);
   --aviso-fondo: rgba(251, 191, 36, .12); --aviso-texto: #FCD34D;
   --sombra-3: 0 8px 24px rgba(0, 0, 0, .5);

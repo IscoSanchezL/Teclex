@@ -3,7 +3,7 @@
  */
 let cache = null;
 
-const RESPALDO = [{ id: 1, clave: 'fila-base', nombre: 'Fila base', emoji: '🏠', color: ['#8A70FA', '#6C4CF5'], descripcion: 'Tus dedos llegan a casa' }];
+const RESPALDO = [{ id: 1, clave: 'fila-base', nombre: 'Fila base', emoji: '🏠', color: ['#2F78FF', '#084AF3'], descripcion: 'Tus dedos llegan a casa' }];
 
 export async function cargarMundos() {
   if (cache) return cache;

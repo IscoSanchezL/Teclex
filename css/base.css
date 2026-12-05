@@ -95,7 +95,7 @@ legend { padding: 0; }
   background: var(--violeta-100); color: var(--violeta-700);
   font-weight: 800; font-size: .85rem;
 }
-[data-theme="dark"] .etiqueta { background: rgba(167, 148, 255, .2); color: var(--violeta-200); }
+[data-theme="dark"] .etiqueta { background: rgba(148, 179, 255, .2); color: var(--violeta-200); }
 .etiqueta--sol { background: var(--sol-300); color: #4A3500; }
 [data-theme="dark"] .etiqueta--sol { background: rgba(255, 208, 74, .2); color: var(--sol-300); }
 

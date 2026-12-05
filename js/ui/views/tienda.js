@@ -19,7 +19,7 @@ import { t, loc } from '../../i18n/index.js';
 
 const CATS = ['todo', 'accesorio', 'mascota', 'deco', 'escena', 'fondo', 'marco', 'tema', 'consumible'];
 const PROBABLES = ['accesorio', 'mascota', 'deco', 'escena', 'fondo', 'marco'];
-const MUESTRA_TEMA = { bosque: ['#2E9E6B', '#0F5C3C'], oceano: ['#2D9CDB', '#0B4F8A'], atardecer: ['#FF8A5B', '#B8336A'], neon: ['#C13CFF', '#00E5FF'] };
+const MUESTRA_TEMA = { bosque: ['#2E9E6B', '#0F5C3C'], oceano: ['#2D9CDB', '#0B4F8A'], atardecer: ['#FF8A5B', '#B8336A'], neon: ['#3C66FF', '#00E5FF'] };
 
 export async function render() {
   let u = state.user;

@@ -10,7 +10,7 @@ const NIVELES = {
   plata:    { a: '#FFFFFF', b: '#B7BFCD', c: '#586275', cinta: ['#3F66D6', '#1E3A9E'], banda: 'rgba(255,255,255,.85)' },
   oro:      { a: '#FFF3B0', b: '#F2B01E', c: '#8C5600', cinta: ['#F7A92A', '#C97806'], banda: 'rgba(255,240,170,.5)' },
   diamante: { a: '#EAFCFF', b: '#4FC3F0', c: '#195F9C', cinta: ['#3DB8F0', '#1B78B8'], banda: 'rgba(230,252,255,.55)' },
-  arcoiris: { a: '#F1E6FF', b: '#8A70FA', c: '#3A25AE', cinta: ['#9A82FF', '#4527B8'], banda: 'rgba(255,255,255,.5)' },
+  arcoiris: { a: '#E6ECFF', b: '#2F78FF', c: '#254EAE', cinta: ['#82A6FF', '#052C9A'], banda: 'rgba(255,255,255,.5)' },
 };
 let n = 0;
 
@@ -37,7 +37,7 @@ export function medallaSVG({ nivel = 'oro', icono = 'star', tam = 96, bloqueada 
   el.className = `medalla ${bloqueada ? 'medalla--bloqueada' : ''} medalla--${nivel}`;
   el.style.setProperty('--tam', `${tam}px`);
   const borde = nivel === 'arcoiris'
-    ? `<linearGradient id="${id}r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6B8B"/><stop offset=".3" stop-color="#FFD04A"/><stop offset=".6" stop-color="#3DDBB0"/><stop offset="1" stop-color="#6C4CF5"/></linearGradient>` : '';
+    ? `<linearGradient id="${id}r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6B8B"/><stop offset=".3" stop-color="#FFD04A"/><stop offset=".6" stop-color="#3DDBB0"/><stop offset="1" stop-color="#084AF3"/></linearGradient>` : '';
   const aro = nivel === 'arcoiris' ? `url(#${id}r)` : `url(#${id}a)`;
   const cuñas = Array.from({ length: 16 }, (_, i) => {
     const a0 = (i / 16) * Math.PI * 2, a1 = ((i + 1) / 16) * Math.PI * 2, R = 33;
@@ -56,7 +56,7 @@ export function medallaSVG({ nivel = 'oro', icono = 'star', tam = 96, bloqueada 
       <filter id="${id}s" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="2.4"/></filter>
       ${borde}
     </defs>
-    <ellipse cx="50" cy="124" rx="28" ry="3.6" fill="#140B4A" opacity=".3" filter="url(#${id}s)"/>
+    <ellipse cx="50" cy="124" rx="28" ry="3.6" fill="#001040" opacity=".3" filter="url(#${id}s)"/>
     <!-- cinta en V -->
     <polygon points="10,0 28,0 55,42 41,45" fill="url(#${id}k)"/>
     <polygon points="17,0 21,0 50,43 46,44" fill="${t.banda}"/>

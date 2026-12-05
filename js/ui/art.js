@@ -40,9 +40,9 @@ export const POSES = {
 
 /**
  * Imagen o placeholder.
- * ilustracion('mundo-3', { emoji:'🌉', gradiente:['#8A70FA','#3DDBB0'], alt:'...', clase:'' })
+ * ilustracion('mundo-3', { emoji:'🌉', gradiente:['#2F78FF','#3DDBB0'], alt:'...', clase:'' })
  */
-export function ilustracion(clave, { emoji = '✨', gradiente = ['#8A70FA', '#4FB6FF'], alt = '', clase = '', eager = false } = {}) {
+export function ilustracion(clave, { emoji = '✨', gradiente = ['#2F78FF', '#4FB6FF'], alt = '', clase = '', eager = false } = {}) {
   const url = urlAsset(clave);
   if (url) {
     return h('img', {

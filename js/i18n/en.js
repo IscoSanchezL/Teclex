@@ -1244,7 +1244,7 @@ export default {
   "perfil.pedirEliminar": "Ask to delete my data",
   "perfil.leerAviso": "Read the privacy notice",
   // ── Administración ──
-  "preset.violeta": "Violet (original)",
+  "preset.violeta": "Iskonex blue (original)",
   "preset.oceano": "Ocean",
   "preset.turquesa": "Turquoise",
   "preset.bosque": "Forest",
@@ -1404,7 +1404,7 @@ export default {
   "adm.marca.portada": "Cover image",
   "adm.marca.portadaAyuda": "Horizontal, up to 1400 px wide. Avoid photos with faces of minors.",
   "adm.marca.guardar": "Save brand",
-  "adm.col.hexErr": "Enter a color like #6C4CF5",
+  "adm.col.hexErr": "Enter a color like #084AF3",
   "adm.col.selector": "{e}: color picker",
   "adm.col.hex": "{e}: hexadecimal code",
   "adm.col.delColor": "{n} of the main color",

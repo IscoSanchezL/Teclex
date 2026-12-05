@@ -1244,7 +1244,7 @@ export default {
   "perfil.pedirEliminar": "Pedir eliminar mis datos",
   "perfil.leerAviso": "Leer el aviso de privacidad",
   // ── Administración ──
-  "preset.violeta": "Violeta (original)",
+  "preset.violeta": "Azul Iskonex (original)",
   "preset.oceano": "Océano",
   "preset.turquesa": "Turquesa",
   "preset.bosque": "Bosque",
@@ -1404,7 +1404,7 @@ export default {
   "adm.marca.portada": "Imagen de portada",
   "adm.marca.portadaAyuda": "Horizontal, hasta 1400 px de ancho. Evita fotos con rostros de menores.",
   "adm.marca.guardar": "Guardar marca",
-  "adm.col.hexErr": "Escribe un color como #6C4CF5",
+  "adm.col.hexErr": "Escribe un color como #084AF3",
   "adm.col.selector": "{e}: selector de color",
   "adm.col.hex": "{e}: código hexadecimal",
   "adm.col.delColor": "{n} del color principal",

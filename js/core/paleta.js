@@ -6,10 +6,10 @@
  */
 import { t } from '../i18n/index.js';
 
-export const PALETA_ORIGINAL = { primario: '#6C4CF5', acento: '#FF6B5B' };
+export const PALETA_ORIGINAL = { primario: '#084AF3', acento: '#FF6B5B' };
 
 export const PRESETS = [
-  { id: 'violeta', get nombre() { return t('preset.violeta'); }, primario: '#6C4CF5', acento: '#FF6B5B' },
+  { id: 'violeta', get nombre() { return t('preset.violeta'); }, primario: '#084AF3', acento: '#FF6B5B' },
   { id: 'oceano', get nombre() { return t('preset.oceano'); }, primario: '#1E78C8', acento: '#FFB84D' },
   { id: 'turquesa', get nombre() { return t('preset.turquesa'); }, primario: '#0E9F9A', acento: '#FF7A59' },
   { id: 'bosque', get nombre() { return t('preset.bosque'); }, primario: '#2E9E6B', acento: '#F2A93B' },
@@ -18,7 +18,7 @@ export const PRESETS = [
   { id: 'indigo', get nombre() { return t('preset.indigo'); }, primario: '#4C5BD4', acento: '#FF8A5C' },
   { id: 'rojo', get nombre() { return t('preset.rojo'); }, primario: '#C62828', acento: '#F2B632' },
   { id: 'grafito', get nombre() { return t('preset.grafito'); }, primario: '#4B5563', acento: '#F59E0B' },
-  { id: 'lavanda', get nombre() { return t('preset.lavanda'); }, primario: '#8E7CC3', acento: '#F4A7B9' },
+  { id: 'lavanda', get nombre() { return t('preset.lavanda'); }, primario: '#7C90C3', acento: '#F4A7B9' },
 ];
 
 /* ── Utilidades de color ── */
@@ -45,7 +45,7 @@ export function armonias(hex) {
 }
 
 /** Texto sobre el color principal: blanco si contrasta (≥ 4.5), si no un azul muy oscuro. */
-const tinta = (hex) => (contraste(hex, '#FFFFFF') >= 4.5 ? '#FFFFFF' : '#14102E');
+const tinta = (hex) => (contraste(hex, '#FFFFFF') >= 4.5 ? '#FFFFFF' : '#04102E');
 const mezcla = (c, pct, con = '#fff') => `color-mix(in srgb, ${c} ${pct}%, ${con})`;
 
 /** Genera el CSS completo para una paleta { primario, acento }. */
@@ -61,16 +61,16 @@ export function cssDePaleta({ primario, acento } = {}) {
     --primario: ${P}; --primario-hover: ${mezcla(P, 86, '#000')}; --primario-tinta: ${tinta(P)}; --foco: ${mezcla(P, 70, '#000')}; --enlace: ${mezcla(P, 86, '#000')};
     --borde: color-mix(in srgb, ${P} 18%, transparent);
     --malla-1: ${mezcla(P, 16)}; --malla-2: ${mezcla(P, 8, '#CFEFFF')}; --malla-3: ${mezcla(A, 16)}; --malla-4: ${mezcla(P, 6, '#DFFBEF')};
-    --blob-1: ${mezcla(P, 60)}; --blob-2: ${mezcla(A, 62)}; --blob-3: ${mezcla(P, 30, '#5FE3C0')};
+    --blob-1: ${mezcla(P, 60)}; --blob-2: ${mezcla(A, 62)}; --blob-3: ${mezcla(P, 30, '#7AB5FF')};
     --sombra-boton: 0 4px 0 ${mezcla(P, 70, '#000')}, 0 10px 20px color-mix(in srgb, ${P} 35%, transparent);
   }`;
   const PL = mezcla(P, 62), AL = mezcla(A, 80);
   const oscuro = `:root[data-theme="dark"] {${escala}
     --violeta-500: ${PL};
-    --fondo: ${mezcla(P, 14, '#07060F')}; --superficie: ${mezcla(P, 20, '#0A0916')}; --superficie-2: ${mezcla(P, 28, '#0A0916')};
-    --primario: ${PL}; --primario-hover: ${mezcla(P, 50)}; --primario-tinta: #14102E; --enlace: ${mezcla(P, 45)};
+    --fondo: ${mezcla(P, 14, '#06080F')}; --superficie: ${mezcla(P, 20, '#090D16')}; --superficie-2: ${mezcla(P, 28, '#090D16')};
+    --primario: ${PL}; --primario-hover: ${mezcla(P, 50)}; --primario-tinta: #04102E; --enlace: ${mezcla(P, 45)};
     --borde: color-mix(in srgb, ${P} 30%, rgba(255, 255, 255, .06)); --coral-500: ${AL};
-    --malla-1: ${mezcla(P, 32, '#0A0916')}; --malla-2: ${mezcla(P, 14, '#0B2A44')}; --malla-3: ${mezcla(A, 24, '#0A0916')}; --malla-4: ${mezcla(P, 14, '#0C3A36')};
+    --malla-1: ${mezcla(P, 32, '#090D16')}; --malla-2: ${mezcla(P, 14, '#0B2A44')}; --malla-3: ${mezcla(A, 24, '#090D16')}; --malla-4: ${mezcla(P, 14, '#0C3A36')};
     --sombra-boton: 0 4px 0 ${mezcla(P, 60, '#000')}, 0 10px 20px rgba(0, 0, 0, .4);
   }`;
   /* Vista sobria (docentes y administración): solo los acentos, los fondos grises se conservan */

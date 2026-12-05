@@ -7,7 +7,7 @@
 @property --ang { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
 @keyframes ang-gira { to { --ang: 360deg; } }
 
-:root { --luz: rgba(108, 76, 245, .12); }
+:root { --luz: rgba(8, 74, 243, .12); }
 [data-theme="dark"] { --luz: rgba(255, 255, 255, .08); }
 
 /* ── Foco de luz bajo el puntero ── */
@@ -31,7 +31,7 @@
 /* ── Aurora de fondo (solo estilo medio y portada) ── */
 .fondo__malla::after {
   content: ''; position: absolute; inset: 8% 12%;
-  background: conic-gradient(from var(--ang), rgba(108,76,245,.55), rgba(255,107,91,.45), rgba(255,208,74,.4), rgba(61,219,176,.45), rgba(79,182,255,.5), rgba(108,76,245,.55));
+  background: conic-gradient(from var(--ang), rgba(76, 125, 245,.55), rgba(255,107,91,.45), rgba(255,208,74,.4), rgba(61,219,176,.45), rgba(79,182,255,.5), rgba(76, 125, 245,.55));
   filter: blur(90px); opacity: .32; border-radius: 50%;
 }
 [data-theme="dark"] .fondo__malla::after { opacity: .22; }
@@ -69,7 +69,7 @@ body::after {
 .coach__cab { display: flex; align-items: center; gap: .7rem; }
 .coach__cab strong { font: 600 1.1rem var(--fuente-titulo); display: block; line-height: 1.1; }
 .coach__cab small { color: var(--texto-suave); font-weight: 700; }
-.coach__ic { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 14px; color: #fff; background: linear-gradient(135deg, var(--violeta-400), #FF6B5B); box-shadow: 0 0 22px rgba(138, 112, 250, .55); animation: ic-brilla 3s ease-in-out infinite; }
+.coach__ic { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 14px; color: #fff; background: linear-gradient(135deg, var(--violeta-400), #FF6B5B); box-shadow: 0 0 22px rgba(112, 152, 250, .55); animation: ic-brilla 3s ease-in-out infinite; }
 @keyframes ic-brilla { 50% { box-shadow: 0 0 34px rgba(255, 107, 91, .6); transform: rotate(8deg) scale(1.05); } }
 .coach__texto { margin: 0; min-height: 4.2em; font-weight: 700; }
 .coach__texto::after { content: ''; display: inline-block; width: 2px; height: 1em; margin-left: 2px; vertical-align: -.12em; background: var(--primario); animation: cursor 1s steps(1) infinite; }

@@ -1,7 +1,7 @@
 /** Confeti ligero en <canvas> (≈ 1 KB, sin librerías). No hace nada con movimiento reducido. */
 import { movimientoReducido } from '../core/utils.js';
 
-const COLORES = ['#8A70FA', '#FF6B5B', '#FFD04A', '#3DDBB0', '#4FB6FF', '#FF8AD8'];
+const COLORES = ['#2F78FF', '#FF6B5B', '#FFD04A', '#3DDBB0', '#4FB6FF', '#FF8AD8'];
 
 export function confeti({ cantidad = 110, duracion = 2200, origen = null } = {}) {
   if (movimientoReducido()) return;

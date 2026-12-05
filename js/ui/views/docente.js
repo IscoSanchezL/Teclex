@@ -96,7 +96,7 @@ export async function render({ query }) {
       const n = inscs.filter((i) => i.classId === c.id).length;
       const porLista = Number(c.grado) <= 2;   // solo 2.º ingresa por lista; de 3.º a 6.º todos entran con Google
       return h('article', { class: 'panel clase-panel' },
-        h('header', { class: 'clase-panel__cab', style: { '--c': c.color || '#6C4CF5' } }, h('div', {}, h('h2', {}, c.nombre), h('small', { class: 'suave' }, `${t('grado.etq', { g: c.grado })}${c.grupo ? ` · ${c.grupo}` : ''} · ${n} ${n === 1 ? t('doc.estudiante') : t('doc.estudiantes')}`)),
+        h('header', { class: 'clase-panel__cab', style: { '--c': c.color || '#084AF3' } }, h('div', {}, h('h2', {}, c.nombre), h('small', { class: 'suave' }, `${t('grado.etq', { g: c.grado })}${c.grupo ? ` · ${c.grupo}` : ''} · ${n} ${n === 1 ? t('doc.estudiante') : t('doc.estudiantes')}`)),
           h('div', { class: 'codigos' },
             porLista && c.claveAlumnos ? h('div', { class: 'codigos__item' }, h('small', {}, t('doc.ingresoLista')), h('button', { class: 'codigo codigo--acceso', type: 'button', title: t('doc.ingresoListaTitle'), onclick: async () => { try { await navigator.clipboard.writeText(c.claveAlumnos); toast(t('doc.codigoCopiado', { c: c.claveAlumnos })); } catch { toast(t('doc.codigoMostrar', { c: c.claveAlumnos }), { tipo: 'info' }); } } }, c.claveAlumnos, icono('copy', { tam: 14 }))) : null,
             h('div', { class: 'codigos__item' }, h('small', {}, t('doc.conGoogle')), h('button', { class: 'codigo', type: 'button', title: t('doc.compartirTitle'), onclick: () => modalCompartir(c) }, c.codigo, icono('qr', { tam: 14 }))))),

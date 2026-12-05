@@ -5,22 +5,22 @@
 
 :root {
   /* ── Paleta base ── */
-  --violeta-50: #F1EEFF;  --violeta-100: #E2DBFF; --violeta-200: #C5B8FF; --violeta-300: #A794FF;
-  --violeta-400: #8A70FA; --violeta-500: #6C4CF5; --violeta-600: #5636E0; --violeta-700: #4527B8; --violeta-800: #2B1A7A; --violeta-900: #1D1250;
+  --violeta-50: #EAF2FF;  --violeta-100: #D6E6FF; --violeta-200: #ADCBFF; --violeta-300: #6FA6FF;
+  --violeta-400: #2F78FF; --violeta-500: #084AF3; --violeta-600: #0638C4; --violeta-700: #052C9A; --violeta-800: #03206E; --violeta-900: #001F64;
   --coral-300: #FFB1A5;   --coral-400: #FF8A7A;   --coral-500: #FF6B5B;   --coral-600: #E84F3F;
   --menta-300: #7BE8CC;   --menta-400: #3DDBB0;   --menta-500: #18BE94;   --menta-700: #0B7A60;
   --sol-300: #FFE17A;     --sol-400: #FFD04A;     --sol-500: #FFB800;
   --cielo-400: #4FB6FF;   --cielo-600: #1E78C8;
 
   /* ── Semánticos (modo claro) ── */
-  --fondo: #F7F5FF;
+  --fondo: #F3F8FF;
   --superficie: #FFFFFF;
-  --superficie-2: #F1EEFF;
+  --superficie-2: #EAF2FF;
   --vidrio: rgba(255, 255, 255, 0.72);
   --vidrio-borde: rgba(255, 255, 255, 0.85);
-  --borde: rgba(76, 60, 160, 0.14);
-  --texto: #1D1A3A;
-  --texto-suave: #55527C;       /* ≥ 6:1 sobre --fondo */
+  --borde: rgba(20, 70, 190, 0.14);
+  --texto: #0A1B44;
+  --texto-suave: #4A5A82;       /* ≥ 6:1 sobre --fondo */
   --primario: var(--violeta-500);
   --primario-hover: var(--violeta-600);
   --primario-tinta: #FFFFFF;
@@ -36,11 +36,11 @@
   --dedo-anular: #FFC93C;
   --dedo-medio: #3DDBB0;
   --dedo-indice: #4FB6FF;
-  --dedo-pulgar: #A794FF;
+  --dedo-pulgar: #6FA6FF;
 
   /* ── Malla de fondo ── */
-  --malla-1: #E6DEFF; --malla-2: #D5F3FF; --malla-3: #FFE6DF; --malla-4: #DFFBEF;
-  --blob-1: #A794FF;  --blob-2: #FF9E8F;  --blob-3: #5FE3C0;
+  --malla-1: #DCEBFF; --malla-2: #D5F3FF; --malla-3: #E1ECFF; --malla-4: #DFFBEF;
+  --blob-1: #6FA6FF;  --blob-2: #5CE8FF;  --blob-3: #7AB5FF;
   --blob-opacidad: 0.38;
 
   /* ── Forma ── */
@@ -51,10 +51,10 @@
   --r-pill: 999px;
 
   /* ── Sombras en capas, suaves y con tinte violeta ── */
-  --sombra-1: 0 1px 2px rgba(60, 40, 160, .06), 0 4px 10px rgba(60, 40, 160, .06);
-  --sombra-2: 0 2px 4px rgba(60, 40, 160, .06), 0 10px 24px rgba(60, 40, 160, .10), 0 24px 48px rgba(60, 40, 160, .06);
-  --sombra-3: 0 4px 8px rgba(60, 40, 160, .08), 0 18px 40px rgba(60, 40, 160, .16), 0 40px 80px rgba(60, 40, 160, .10);
-  --sombra-boton: 0 4px 0 var(--violeta-700), 0 10px 20px rgba(108, 76, 245, .35);
+  --sombra-1: 0 1px 2px rgba(0, 40, 140, .06), 0 4px 10px rgba(0, 40, 140, .06);
+  --sombra-2: 0 2px 4px rgba(0, 40, 140, .06), 0 10px 24px rgba(0, 40, 140, .10), 0 24px 48px rgba(0, 40, 140, .06);
+  --sombra-3: 0 4px 8px rgba(0, 40, 140, .08), 0 18px 40px rgba(0, 40, 140, .16), 0 40px 80px rgba(0, 40, 140, .10);
+  --sombra-boton: 0 4px 0 var(--violeta-700), 0 10px 20px rgba(8, 74, 243, .35);
 
   /* ── Espacios ── */
   --e1: .25rem; --e2: .5rem; --e3: .75rem; --e4: 1rem; --e5: 1.5rem; --e6: 2rem; --e7: 3rem; --e8: 4.5rem;
@@ -80,30 +80,30 @@
 
 /* ── Modo oscuro ── */
 [data-theme="dark"] {
-  --fondo: #13112A;
-  --superficie: #1F1C42;
-  --superficie-2: #2A2659;
-  --vidrio: rgba(34, 30, 76, 0.66);
+  --fondo: #061230;
+  --superficie: #0C1C4A;
+  --superficie-2: #13286A;
+  --vidrio: rgba(10, 26, 70, 0.66);
   --vidrio-borde: rgba(255, 255, 255, 0.10);
-  --borde: rgba(190, 180, 255, 0.16);
-  --texto: #F3F1FF;
-  --texto-suave: #BDB8E6;
-  --primario: #8A70FA;
-  --primario-hover: #9C85FF;
-  --primario-tinta: #14102E;       /* texto oscuro sobre violeta claro = contraste AA */
+  --borde: rgba(150, 190, 255, 0.16);
+  --texto: #EEF5FF;
+  --texto-suave: #A9BEE6;
+  --primario: #2F78FF;
+  --primario-hover: #74A6FF;
+  --primario-tinta: #04102E;       /* texto oscuro sobre violeta claro = contraste AA */
   --foco: #FFE17A;
-  --enlace: #B9A8FF;
+  --enlace: #8FBBFF;
 
   --ok: #3DDBB0;  --ok-texto: #6FF0CB;  --ok-fondo: rgba(61, 219, 176, .16);
   --mal: #FF7B80; --mal-texto: #FF9A9E; --mal-fondo: rgba(255, 123, 128, .16);
 
-  --malla-1: #2B2160; --malla-2: #123652; --malla-3: #3B1E4A; --malla-4: #113D3A;
+  --malla-1: #0F2A6E; --malla-2: #123652; --malla-3: #0A3A5E; --malla-4: #113D3A;
   --blob-opacidad: 0.30;
 
   --sombra-1: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 10px rgba(0, 0, 0, .25);
   --sombra-2: 0 2px 4px rgba(0, 0, 0, .3), 0 10px 24px rgba(0, 0, 0, .35), 0 24px 48px rgba(0, 0, 0, .25);
   --sombra-3: 0 4px 8px rgba(0, 0, 0, .35), 0 18px 40px rgba(0, 0, 0, .45), 0 40px 80px rgba(0, 0, 0, .3);
-  --sombra-boton: 0 4px 0 #4A34B8, 0 10px 20px rgba(0, 0, 0, .4);
+  --sombra-boton: 0 4px 0 #0A3BB0, 0 10px 20px rgba(0, 0, 0, .4);
 }
 
 /* ── Modo daltónico: azul/naranja en lugar de verde/rojo ── */

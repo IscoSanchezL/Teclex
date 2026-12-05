@@ -35,7 +35,7 @@ export function aplicarPrefs(prefs = state.prefs) {
   if (tc) r.dataset.temaColor = tc; else delete r.dataset.temaColor;
   r.dataset.colorblind = prefs.daltonico ? 'on' : 'off';
   r.dataset.motion = prefs.movimiento === 'reducido' || mqMovimiento.matches ? 'reducido' : 'completo';
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', oscuro ? '#13112A' : '#6C4CF5');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', oscuro ? '#061230' : '#084AF3');
 }
 
 /** Estilo según quién entra: personal docente/administrativo → "staff" (sobrio); estudiantes → por grado. */
