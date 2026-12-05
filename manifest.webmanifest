@@ -1,0 +1,19 @@
+{
+  "name": "TECLEX · Aprende a teclear jugando / Learn to type by playing",
+  "short_name": "TECLEX",
+  "description": "Práctica de mecanografía en español e inglés para primaria. / Typing practice in Spanish and English for elementary school.",
+  "lang": "es",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F5FF",
+  "theme_color": "#6C4CF5",
+  "categories": ["education", "kids"],
+  "icons": [
+    { "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/img/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

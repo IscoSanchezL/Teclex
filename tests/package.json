@@ -1,0 +1,26 @@
+{
+  "name": "teclex-tests-reglas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "firebase emulators:exec --only firestore --project demo-teclex \"node reglas.test.mjs\"",
+    "carga": "node carga.mjs",
+    "offline": "node offline.mjs",
+    "test:progreso": "firebase emulators:exec --only firestore --project demo-teclex \"node progreso.test.mjs\"",
+    "test:gamificacion": "firebase emulators:exec --only firestore --project demo-teclex \"node gamificacion.test.mjs\"",
+    "test:clases": "firebase emulators:exec --only firestore --project demo-teclex \"node clases.test.mjs\"",
+    "test:puras": "node motor.test.mjs && node curriculo.test.mjs && node duelo.test.mjs && node curriculo-en.test.mjs && node i18n.test.mjs && node reto-clase.test.mjs",
+    "test:todo": "npm run test:puras && npm test && npm run test:progreso && npm run test:gamificacion && npm run test:clases && npm run test:admin && npm run test:antiguo && npm run test:retos && npm run test:duelos && npm run test:reconciliar",
+    "test:duelos": "firebase emulators:exec --only firestore --project demo-teclex \"node duelos.test.mjs\"",
+    "test:retos": "firebase emulators:exec --only firestore --project demo-teclex \"node retos.test.mjs\"",
+    "test:antiguo": "firebase emulators:exec --only firestore --project demo-teclex \"node perfil-antiguo.test.mjs\"",
+    "test:reconciliar": "firebase emulators:exec --only firestore --project demo-teclex \"node reconciliar.test.mjs\"",
+    "test:admin": "firebase emulators:exec --only firestore --project demo-teclex \"node admin.test.mjs\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^3.0.4",
+    "firebase": "^10.14.1",
+    "firebase-tools": "^13.0.0",
+    "playwright": "^1.48.0"
+  }
+}

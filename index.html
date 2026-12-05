@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es" translate="no" data-theme="light" data-textsize="normal" data-font="normal" data-colorblind="off" data-motion="completo" data-estilo="medio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="pagina.titulo">TECLEX · Aprende a teclear jugando</title>
+  <meta name="description" content="Plataforma gratuita para aprender mecanografía en español, con juegos, medallas y teclado latinoamericano (ñ, tildes, ¿ ¡). Para primaria." data-i18n-attr="content:pagina.descripcion">
+  <meta name="theme-color" content="#6C4CF5">
+  <meta name="google" content="notranslate">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Aplica el tema guardado ANTES de pintar (evita el parpadeo claro/oscuro) -->
+  <script>
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem('teclex:prefs') || '{}'), r = document.documentElement;
+        var oscuro = p.tema === 'oscuro' || ((!p.tema || p.tema === 'auto') && matchMedia('(prefers-color-scheme: dark)').matches);
+        r.dataset.theme = oscuro ? 'dark' : 'light';
+        if (p.texto) r.dataset.textsize = p.texto;
+        if (p.fuente) r.dataset.font = p.fuente;
+        if (p.daltonico) r.dataset.colorblind = 'on';
+        if (p.movimiento === 'reducido' || matchMedia('(prefers-reduced-motion: reduce)').matches) r.dataset.motion = 'reducido';
+      } catch (e) { /* sin almacenamiento: se usan los valores por defecto */ }
+    })();
+  </script>
+
+  <!-- Tipografías: títulos redondeados (Fredoka), lectura (Nunito), accesible (Lexend), código (JetBrains Mono) -->
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js">
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js">
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js">
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-check.js">
+  <script>
+    // Precarga de módulos propios solo en navegadores que la integran bien (Chrome/Edge/Firefox). Safari la descarga dos veces y avisa en consola.
+    if (!/^((?!chrome|android|crios|fxios).)*safari/i.test(navigator.userAgent)) {
+      for (const h of ['js/i18n/index.js','js/i18n/es.js','js/i18n/en.js','js/core/state.js','js/core/config.js','js/core/utils.js','js/core/router.js','js/core/routes.js','js/core/marca.js','js/core/levels.js','js/core/grados.js','js/ui/theme.js','js/ui/art.js','js/ui/nav.js','js/ui/efectos.js','js/ui/conexion.js','js/ui/paleta.js','js/ui/logo.js','js/ui/icons.js','js/ui/avatar.js','js/ui/sync-prefs.js','js/ui/overlay.js','js/ui/componentes.js','js/ui/graficas.js','js/ui/medallas.js','js/ui/teclado-deco.js','js/ui/mundos.js','js/ui/hero3d.js','js/ui/views/portada.js','js/auth/auth.js','js/db/firebase.js','js/db/users.js','js/db/store.js']) { const l = document.createElement('link'); l.rel = 'modulepreload'; l.href = h; document.head.appendChild(l); }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Lexend:wght@400;500;600&family=Nunito:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/fondo.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/vistas.css">
+  <link rel="stylesheet" href="css/animaciones.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/staff.css">
+  <link rel="stylesheet" href="css/efectos.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/leccion.css">
+  <link rel="stylesheet" href="css/juegos.css">
+  <link rel="stylesheet" href="css/clases.css">
+  <link rel="stylesheet" href="css/reto-vivo.css">
+
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#view" data-i18n="nav.saltar">Saltar al contenido</a>
+
+  <!-- Fondo vivo: malla de gradientes + formas orgánicas (decorativo) -->
+  <div class="fondo" aria-hidden="true">
+    <div class="fondo__malla"></div>
+    <span class="blob blob--1"></span>
+    <span class="blob blob--2"></span>
+    <span class="blob blob--3"></span>
+    <span class="nube" style="--y:8%;--w:180px;--d:70s;--delay:-10s"></span>
+    <span class="nube" style="--y:22%;--w:120px;--d:95s;--delay:-50s"></span>
+    <span class="nube" style="--y:36%;--w:220px;--d:120s;--delay:-80s"></span>
+  </div>
+
+  <!-- Pantalla de carga inicial -->
+  <div id="splash" class="splash" role="status" aria-live="polite">
+    <div class="splash__tecla" aria-hidden="true">T</div>
+    <p data-i18n="pagina.splash">Preparando tu aventura…</p>
+  </div>
+
+  <div id="app" class="app" data-shell="public" hidden>
+    <aside id="sidebar" class="sidebar" aria-label="Menú principal" data-i18n-attr="aria-label:nav.menuPrincipal"></aside>
+    <div class="principal">
+      <header id="topbar" class="topbar"></header>
+      <main id="view" class="vista" tabindex="-1"></main>
+    </div>
+    <nav id="bottomnav" class="bottomnav" aria-label="Menú móvil" data-i18n-attr="aria-label:nav.menuMovil"></nav>
+  </div>
+
+  <div id="sheet-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+  <div id="sr-announcer" class="sr-only" aria-live="polite" role="status"></div>
+
+  <noscript>
+    <p style="padding:2rem;font-family:sans-serif">Esta plataforma necesita JavaScript para funcionar. Actívalo en tu navegador e inténtalo de nuevo.<br>This platform needs JavaScript to work. Turn it on in your browser and try again.</p>
+  </noscript>
+</body>
+</html>
