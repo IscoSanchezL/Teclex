@@ -1,5 +1,5 @@
 {
-  "version": "936d7f374572",
+  "version": "5a38a17f0201",
   "archivos": [
     "assets/assets.json",
     "assets/img/apple-touch-icon.png",
@@ -9,7 +9,8 @@
     "assets/img/icono-512.png",
     "assets/img/icono-maskable-512.png",
     "assets/img/icono-maskable.svg",
-    "assets/img/logo-tecla.svg",
+    "assets/marca/logo-teclex-icono.png",
+    "assets/marca/logo-teclex.png",
     "assets/marca/portada-gi-school.jpg",
     "css/animaciones.css",
     "css/base.css",
