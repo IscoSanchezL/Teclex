@@ -197,7 +197,8 @@ export default {
   "entrar.punto1": "150+ lessons",
   "entrar.punto2": "No ads",
   "entrar.punto3": "Works offline",
-  "entrar.bienvenido": "Welcome to {nombre}",
+  "entrar.eyebrow": "Secure sign-in",
+  "entrar.bienvenido": "Welcome",
   "entrar.elige": "Choose how you want to sign in.",
   "entrar.privacidadCorta": "We only store what is needed for your progress. No ads or trackers.",
   // ── Dedos y teclado ──

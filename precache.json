@@ -1,5 +1,5 @@
 {
-  "version": "e306479d1620",
+  "version": "0e64dfea3d46",
   "archivos": [
     "assets/assets.json",
     "assets/fonts/archivo-latin.woff2",
@@ -12,9 +12,11 @@
     "assets/img/icono-maskable-512.png",
     "assets/img/icono-maskable.svg",
     "assets/img/red-puntos.svg",
+    "assets/marca/logo-teclex-claro.png",
     "assets/marca/logo-teclex-icono.png",
     "assets/marca/logo-teclex.png",
     "assets/marca/portada-gi-school.jpg",
+    "css/acceso.css",
     "css/animaciones.css",
     "css/base.css",
     "css/clases.css",
@@ -114,6 +116,7 @@
     "js/ui/datos-demo.js",
     "js/ui/decoracion.js",
     "js/ui/efectos.js",
+    "js/ui/escena-acceso.js",
     "js/ui/escena3d.js",
     "js/ui/graficas.js",
     "js/ui/hero3d.js",
