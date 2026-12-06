@@ -10,3 +10,4 @@
 /* En contenedores que ya fijan su propio tamaño el animal llena el ancho */
 .pj .pj3d--foto, .ej__amigo .pj3d--foto, .res__amigo .pj3d--foto, .avatar .avatar__pj.pj3d--foto { width: 100%; }
 .mascotas__op .pj3d--foto { width: 5.4rem; }
+.cuarto .pj3d--cuerpo .pj3d__animal { -webkit-mask-image: linear-gradient(#000 93%, transparent); mask-image: linear-gradient(#000 93%, transparent); }

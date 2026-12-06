@@ -24,7 +24,7 @@ export const ACC3D = {
   '☠️': { k: 'pirata', zona: 'cabeza', t: 'sombrero', w: 1.2, db: 0.5 },
   '🌾': { k: 'paja', zona: 'cabeza', t: 'sombrero', w: 1.35, db: 0.42 },
   '⭐': { k: 'diadema', zona: 'cabeza', t: 'sombrero', w: 1.0, db: 0.45 },
-  '🎧': { k: 'audifonos', zona: 'cabeza', t: 'audifonos', w: 2.35 },
+  '🎧': { k: 'audifonos', zona: 'cabeza', t: 'audifonos', w: 1.9 },
   '🎀': { k: 'lazo', zona: 'cabeza', t: 'lazo', w: 0.46 },
   '🕶️': { k: 'gafasSol', zona: 'cara', t: 'ojos', w: 1.82 },
   '👓': { k: 'gafas', zona: 'cara', t: 'ojos', w: 1.8 },
@@ -55,7 +55,7 @@ function lugar(a, A, spec) {
   let w, cx = ex + dx, y;
   switch (spec.t) {
     case 'sombrero': w = spec.w * hw * mw; y = top + spec.db * (ey - top) - p * w; break;
-    case 'audifonos': w = spec.w * hw * mw; y = ey - 0.3 * (ey - top) - p * w * 0.5; break;
+    case 'audifonos': w = spec.w * hw * mw; y = ey - 0.7 * p * w; break;
     case 'lazo': w = spec.w * hw * mw; cx = ex + 0.36 * hw + dx; y = top + 0.12 * (ey - top) - p * w * 0.5; break;
     case 'ojos': w = spec.w * ed * mw; cx = ex + (spec.dxe || 0) * ed + dx; y = ey - p * w * 0.5; break;
     case 'bigote': w = spec.w * ed * mw; y = ey + 0.62 * ed - p * w * 0.5; break;
