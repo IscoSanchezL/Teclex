@@ -1,10 +1,11 @@
 {
-  "version": "0e64dfea3d46",
+  "version": "54065f02865b",
   "archivos": [
     "assets/assets.json",
     "assets/fonts/archivo-latin.woff2",
     "assets/fonts/jetbrains-mono-latin.woff2",
     "assets/img/apple-touch-icon.png",
+    "assets/img/contornos.svg",
     "assets/img/favicon-32.png",
     "assets/img/favicon.svg",
     "assets/img/icono-192.png",
@@ -23,6 +24,7 @@
     "css/componentes.css",
     "css/efectos.css",
     "css/estilos.css",
+    "css/experiencia.css",
     "css/fondo.css",
     "css/iskonex.css",
     "css/juegos.css",

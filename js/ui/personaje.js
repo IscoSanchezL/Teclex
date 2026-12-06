@@ -48,9 +48,9 @@ const cuerpo = (id, p) => `
   <ellipse cx="100" cy="184" rx="27" ry="33" fill="${p.v}" opacity=".95"/>
   <ellipse cx="55" cy="168" rx="11" ry="21" transform="rotate(16 55 168)" fill="url(#${id}a)"/><ellipse cx="145" cy="168" rx="11" ry="21" transform="rotate(-16 145 168)" fill="url(#${id}a)"/>`;
 const cabeza = (id) => `<ellipse cx="100" cy="96" rx="58" ry="50" fill="url(#${id}a)"/><ellipse cx="76" cy="66" rx="24" ry="9" fill="#fff" opacity=".28" transform="rotate(-22 76 66)"/>`;
-const ojos = (extra = '') => `
+const ojos = (extra = '') => `<g class="pj-ojos">
   <ellipse cx="76" cy="98" rx="10" ry="12.5" fill="${OJO}"/><ellipse cx="124" cy="98" rx="10" ry="12.5" fill="${OJO}"/>
-  <circle cx="72.5" cy="93" r="4.2" fill="#fff"/><circle cx="120.5" cy="93" r="4.2" fill="#fff"/><circle cx="80" cy="103" r="2" fill="#fff" opacity=".8"/><circle cx="128" cy="103" r="2" fill="#fff" opacity=".8"/>${extra}`;
+  <circle cx="72.5" cy="93" r="4.2" fill="#fff"/><circle cx="120.5" cy="93" r="4.2" fill="#fff"/><circle cx="80" cy="103" r="2" fill="#fff" opacity=".8"/><circle cx="128" cy="103" r="2" fill="#fff" opacity=".8"/>${extra}</g>`;
 const mejillas = `<ellipse cx="58" cy="118" rx="9" ry="6" fill="#FF8FA8" opacity=".55"/><ellipse cx="142" cy="118" rx="9" ry="6" fill="#FF8FA8" opacity=".55"/>`;
 const sonrisa = (c = OJO) => `<path d="M91 121Q100 130 109 121" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`;
 
@@ -206,6 +206,7 @@ export function personajeSVG(especie = 'zorro', { acc = [], tam = 200, cabeza: s
     <linearGradient id="${id}g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4C8DFF"/><stop offset="1" stop-color="#2358D6"/></linearGradient>
     <linearGradient id="${id}g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#F2A900"/></linearGradient>
     <linearGradient id="CAPA${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF5C7A"/><stop offset="1" stop-color="#B3243F"/></linearGradient>
+    <filter id="${id}l" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="b"/><feSpecularLighting in="b" surfaceScale="5" specularConstant=".75" specularExponent="24" lighting-color="#fff" result="sp"><feDistantLight azimuth="235" elevation="52"/></feSpecularLighting><feComposite in="sp" in2="SourceAlpha" operator="in" result="sp2"/><feComposite in="SourceGraphic" in2="sp2" operator="arithmetic" k1="0" k2="1" k3=".6" k4="0"/></filter>
     <filter id="${id}s" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>`;
   const arte = `${puestos.espalda ? dib(puestos.espalda).replace('url(#CAPA)', `url(#CAPA${id})`) : ''}
     ${e.atras}
@@ -215,6 +216,6 @@ export function personajeSVG(especie = 'zorro', { acc = [], tam = 200, cabeza: s
   const vb = soloCabeza ? '24 6 152 148' : '0 0 200 240';
   const alto = soloCabeza ? tam * (148 / 152) : tam * 1.2;
   const el = h('span', { class: `pj3d pj3d--${sp} ${clase}`, role: 'img', 'aria-label': `Mascota ${p.nombre}` });
-  el.innerHTML = `<svg viewBox="${vb}" width="${tam}" height="${alto}" focusable="false" aria-hidden="true">${defs}${soloCabeza ? '' : `<ellipse cx="100" cy="228" rx="56" ry="7" fill="#001040" opacity=".3" filter="url(#${id}s)"/>`}${arte}</svg>`;
+  el.innerHTML = `<svg viewBox="${vb}" width="${tam}" height="${alto}" focusable="false" aria-hidden="true">${defs}${soloCabeza ? '' : `<ellipse cx="100" cy="228" rx="56" ry="7" fill="#001040" opacity=".3" filter="url(#${id}s)"/>`}<g${tam >= 90 ? ` filter="url(#${id}l)"` : ''}>${arte}</g></svg>`;
   return el;
 }

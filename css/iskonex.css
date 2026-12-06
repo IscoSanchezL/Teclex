@@ -189,3 +189,7 @@ html:root[data-estilo][data-theme="dark"] .inicio--ludico .tile--racha, html:roo
 }
 html:root[data-estilo] .inicio--ludico .tile .suave, html:root[data-estilo] .inicio--ludico .tile__tit, html:root[data-estilo] .inicio--ludico .tile__num small { color: var(--texto-suave); opacity: 1; }
 html:root[data-estilo] .inicio--ludico .tile:nth-child(4), html:root[data-estilo][data-theme="dark"] .inicio--ludico .tile:nth-child(4) { background: var(--superficie); color: var(--texto); }
+
+/* ── Dedos: colores de la marca (azules → cian → hielo) ── */
+html:root { --dedo-menique: #3B5BDB; --dedo-anular: #0A7CFB; --dedo-medio: #08BDFF; --dedo-indice: #3FE0E8; --dedo-pulgar: #9CC9FF; }
+html:root[data-theme="dark"] { --dedo-menique: #6C86FF; --dedo-anular: #3D9BFF; --dedo-medio: #2FCBFF; --dedo-indice: #5CF0F0; --dedo-pulgar: #BBD9FF; }
