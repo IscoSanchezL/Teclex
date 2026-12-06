@@ -8,7 +8,7 @@ import { personajeSVG, especieDe, zonaDeAccesorio } from './personaje.js';
 import { decoSVG } from './decoracion.js';
 import { t } from '../i18n/index.js';
 
-export const ZONAS = { get cabeza() { return t('zona.cabeza'); }, get cara() { return t('zona.cara'); }, get cuello() { return t('zona.cuello'); }, get espalda() { return t('zona.espalda'); }, get izquierda() { return t('zona.izquierda'); }, get derecha() { return t('zona.derecha'); }, get pared() { return t('zona.pared'); }, get techo() { return t('zona.techo'); }, get estante() { return t('zona.estante'); } };
+export const ZONAS = { get cabeza() { return t('zona.cabeza'); }, get cara() { return t('zona.cara'); }, get cuello() { return t('zona.cuello'); }, get boca() { return t('zona.boca'); }, get espalda() { return t('zona.espalda'); }, get izquierda() { return t('zona.izquierda'); }, get derecha() { return t('zona.derecha'); }, get pared() { return t('zona.pared'); }, get techo() { return t('zona.techo'); }, get estante() { return t('zona.estante'); } };
 
 /** Devuelve el avatar con el artículo de prueba puesto (sin guardar nada). */
 export function conPrueba(av = {}, it) {
