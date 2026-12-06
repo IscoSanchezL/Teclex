@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "items": [
   {
    "id": "acc-0",
@@ -369,6 +369,114 @@
    "nombre_en": "Globe",
    "precio": 65,
    "emoji": "🌍",
+   "slot": "estante"
+  },
+  {
+   "id": "deco-alfombra",
+   "categoria": "deco",
+   "nombre": "Alfombra arcoíris",
+   "nombre_en": "Rainbow rug",
+   "precio": 45,
+   "emoji": "🟣",
+   "slot": "izquierda"
+  },
+  {
+   "id": "deco-pelota",
+   "categoria": "deco",
+   "nombre": "Pelota de playa",
+   "nombre_en": "Beach ball",
+   "precio": 30,
+   "emoji": "🏐",
+   "slot": "izquierda"
+  },
+  {
+   "id": "deco-pecera",
+   "categoria": "deco",
+   "nombre": "Pecera",
+   "nombre_en": "Fish tank",
+   "precio": 90,
+   "emoji": "🐠",
+   "slot": "izquierda"
+  },
+  {
+   "id": "deco-guitarra",
+   "categoria": "deco",
+   "nombre": "Guitarra",
+   "nombre_en": "Guitar",
+   "precio": 70,
+   "emoji": "🎸",
+   "slot": "derecha"
+  },
+  {
+   "id": "deco-teclado",
+   "categoria": "deco",
+   "nombre": "Teclado musical",
+   "nombre_en": "Music keyboard",
+   "precio": 80,
+   "emoji": "🎼",
+   "slot": "derecha"
+  },
+  {
+   "id": "deco-mapa",
+   "categoria": "deco",
+   "nombre": "Mapamundi",
+   "nombre_en": "World map",
+   "precio": 50,
+   "emoji": "🗺️",
+   "slot": "pared"
+  },
+  {
+   "id": "deco-luces",
+   "categoria": "deco",
+   "nombre": "Luces de colores",
+   "nombre_en": "Party lights",
+   "precio": 60,
+   "emoji": "✨",
+   "slot": "pared"
+  },
+  {
+   "id": "deco-estrellas",
+   "categoria": "deco",
+   "nombre": "Estrellas colgantes",
+   "nombre_en": "Hanging stars",
+   "precio": 55,
+   "emoji": "🌟",
+   "slot": "techo"
+  },
+  {
+   "id": "deco-globos",
+   "categoria": "deco",
+   "nombre": "Globos",
+   "nombre_en": "Balloons",
+   "precio": 40,
+   "emoji": "🎈",
+   "slot": "techo"
+  },
+  {
+   "id": "deco-medallero",
+   "categoria": "deco",
+   "nombre": "Medallero",
+   "nombre_en": "Medal shelf",
+   "precio": 75,
+   "emoji": "🏅",
+   "slot": "estante"
+  },
+  {
+   "id": "deco-suculenta",
+   "categoria": "deco",
+   "nombre": "Suculenta",
+   "nombre_en": "Succulent",
+   "precio": 35,
+   "emoji": "🌵",
+   "slot": "estante"
+  },
+  {
+   "id": "deco-robot",
+   "categoria": "deco",
+   "nombre": "Robot de juguete",
+   "nombre_en": "Toy robot",
+   "precio": 65,
+   "emoji": "🤖",
    "slot": "estante"
   },
   {
