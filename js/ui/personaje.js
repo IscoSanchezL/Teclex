@@ -7,6 +7,7 @@
  *
  * Lienzo 200 × 240. Anclas: cabeza centro (100, 96) · coronilla y = 46 · ojos (76, 98) y (124, 98) · cuerpo y = 120–222.
  */
+import { mascota3dEl, hayMascota3D, zonaDeAccesorio3D } from './mascota3d.js';
 import { h } from '../core/utils.js';
 import { t } from '../i18n/index.js';
 
@@ -190,10 +191,11 @@ const ACC = {
   '🌈': { zona: 'espalda', svg: () => ['#FF5C7A', '#FFA24D', '#FFD04A', '#3DDBB0', '#4FC3F0', '#2F78FF'].map((c, i) => `<path d="M${14 + i * 7} 196A${86 - i * 7} ${86 - i * 7} 0 0 1 ${186 - i * 7} 196" fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round"/>`).join('') },
 };
 
-export const zonaDeAccesorio = (emoji) => ACC[emoji]?.zona || null;
+export const zonaDeAccesorio = (emoji) => zonaDeAccesorio3D(emoji) || ACC[emoji]?.zona || null;
 
 export function personajeSVG(especie = 'zorro', { acc = [], tam = 200, cabeza: soloCabeza = false, clase = '' } = {}) {
   const sp = ESPECIES[especie] ? especie : 'zorro', p = ESPECIES[sp], id = `pj${++n}`;
+  if (hayMascota3D(sp)) return mascota3dEl(sp, { acc, tam, cabeza: soloCabeza, clase, nombre: p.nombre });
   const e = ESP[sp](id, p);
   const puestos = { cabeza: null, cara: null, cuello: null, espalda: null };
   for (const em of acc) { const z = ACC[em]?.zona; if (z) puestos[z] = em; }

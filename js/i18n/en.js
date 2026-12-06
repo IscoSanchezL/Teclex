@@ -586,6 +586,7 @@ export default {
   "zona.cabeza": "On the head",
   "zona.cara": "On the face",
   "zona.cuello": "On the neck",
+  "zona.boca": "On the mouth",
   "zona.espalda": "Behind you",
   "zona.izquierda": "Left side",
   "zona.derecha": "Right side",

@@ -116,5 +116,5 @@ html:root .opcion-avatar[aria-pressed="true"] { border-color: #08BDFF; box-shado
 @media (prefers-reduced-motion: reduce) {
   .fondo::before, .fondo::after, .pj-ojos, .mascotas__op::before, .mascotas__op .pj3d, .cuarto::before, .cuarto::after { animation: none; }
 }
-.mascotas__op .pj3d svg { display: block; width: auto; height: 5.4rem; margin: 0 auto; }
+
 html:root .mascotas__op { padding-bottom: .7rem; }
