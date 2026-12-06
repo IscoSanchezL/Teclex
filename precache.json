@@ -1,5 +1,5 @@
 {
-  "version": "54065f02865b",
+  "version": "926471e5e77c",
   "archivos": [
     "assets/assets.json",
     "assets/fonts/archivo-latin.woff2",
@@ -33,6 +33,7 @@
     "css/leccion.css",
     "css/reto-vivo.css",
     "css/staff.css",
+    "css/teclado-teclex.css",
     "css/tokens.css",
     "css/vistas.css",
     "data/badges.json",
