@@ -24,7 +24,7 @@ export const ACC3D = {
   '☠️': { k: 'pirata', zona: 'cabeza', t: 'sombrero', w: 1.2, db: 0.5 },
   '🌾': { k: 'paja', zona: 'cabeza', t: 'sombrero', w: 1.35, db: 0.42 },
   '⭐': { k: 'diadema', zona: 'cabeza', t: 'sombrero', w: 1.0, db: 0.45 },
-  '🎧': { k: 'audifonos', zona: 'cabeza', t: 'audifonos', w: 1.9 },
+  '🎧': { k: 'audifonos', zona: 'cabeza', t: 'audifonos', w: 1.5 },
   '🎀': { k: 'lazo', zona: 'cabeza', t: 'lazo', w: 0.46 },
   '🕶️': { k: 'gafasSol', zona: 'cara', t: 'ojos', w: 1.82 },
   '👓': { k: 'gafas', zona: 'cara', t: 'ojos', w: 1.8 },
