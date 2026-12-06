@@ -62,7 +62,7 @@ export async function render() {
     await guardarAvatar({ avatar: { ...(state.user.avatar || {}), emoji: e, mascota: dibujada } }); refrescarMarcas();
   };
   const emojis = h('div', { class: 'rejilla-avatares rejilla-avatares--larga', role: 'group', 'aria-label': t('perfil.animalAria') },
-    EMOJIS_AVATAR.map((e) => h('button', { type: 'button', class: 'opcion-avatar', dataset: { emoji: e }, 'aria-pressed': 'false', 'aria-label': t('perfil.avatarAria', { e }), onclick: () => elegirEmoji(e) }, e)));
+    EMOJIS_AVATAR.filter((e) => !Object.keys(ESPECIES).some((k) => ESPECIES[k].gratis && EMOJI_ESPECIE[k] === e)).map((e) => h('button', { type: 'button', class: 'opcion-avatar', dataset: { emoji: e }, 'aria-pressed': 'false', 'aria-label': t('perfil.avatarAria', { e }), onclick: () => elegirEmoji(e) }, e)));
   const libres = Object.entries(ESPECIES).filter(([, v]) => v.gratis);
   const mascotas = h('div', { class: 'rejilla-avatares', role: 'group', 'aria-label': t('perfil.mascotasAria') },
     libres.map(([k, v]) => h('button', { type: 'button', class: 'opcion-avatar opcion-mascota', dataset: { especie: k }, 'aria-pressed': 'false', 'aria-label': t('perfil.mascotaAria', { n: v.nombre }),
