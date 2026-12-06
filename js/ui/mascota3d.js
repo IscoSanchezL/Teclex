@@ -30,7 +30,7 @@ export const ACC3D = {
   '👓': { k: 'gafas', zona: 'cara', t: 'ojos', w: 1.8 },
   '😍': { k: 'gafasCorazon', zona: 'cara', t: 'ojos', w: 1.85 },
   '🤩': { k: 'gafasEstrella', zona: 'cara', t: 'ojos', w: 1.9 },
-  '🏴‍☠️': { k: 'parche', zona: 'cara', t: 'ojos', w: 1.1, dxe: -0.5 },
+  '🏴‍☠️': { k: 'parche', zona: 'cara', t: 'ojos', w: 3.75, dxe: -0.5 },
   '🥸': { k: 'antifaz', zona: 'cara', t: 'ojos', w: 1.95 },
   '🧔': { k: 'bigote', zona: 'boca', t: 'bigote', w: 0.95 },
   '🧣': { k: 'bufanda', zona: 'cuello', t: 'cuello', w: 1.1, dy: 0.18 },
