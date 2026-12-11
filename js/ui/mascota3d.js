@@ -24,7 +24,7 @@ export const ACC3D = {
   '☠️': { k: 'pirata', zona: 'cabeza', t: 'sombrero', w: 1.2, db: 0.5 },
   '🌾': { k: 'paja', zona: 'cabeza', t: 'sombrero', w: 1.35, db: 0.42 },
   '⭐': { k: 'diadema', zona: 'cabeza', t: 'sombrero', w: 1.0, db: 0.45 },
-  '🎧': { k: 'audifonos', zona: 'cabeza', t: 'audifonos', w: 1.9 },
+  '🎧': { k: 'audifonos', zona: 'cabeza', t: 'audifonos', w: 1.5 },
   '🎀': { k: 'lazo', zona: 'cabeza', t: 'lazo', w: 0.46 },
   '🕶️': { k: 'gafasSol', zona: 'cara', t: 'ojos', w: 1.82 },
   '👓': { k: 'gafas', zona: 'cara', t: 'ojos', w: 1.8 },
@@ -39,7 +39,7 @@ export const ACC3D = {
   '🌺': { k: 'collarFlores', zona: 'cuello', t: 'cuello', w: 0.85, dy: -0.02 },
   '🏝️': { k: 'panuelo', zona: 'cuello', t: 'cuello', w: 0.92, dy: 0.2 },
   '🦸': { k: 'capa', zona: 'espalda', t: 'espalda', w: 2.05, dy: 0.1, atras: true },
-  '🪽': { k: 'alas', zona: 'espalda', t: 'alas', w: 2.7, atras: true },
+  '🪽': { k: 'alas', zona: 'espalda', t: 'alas', w: 1.8, atras: true },
   '🌈': { k: 'arcoiris', zona: 'espalda', t: 'arco', w: 2.7, atras: true },
 };
 
@@ -61,7 +61,7 @@ function lugar(a, A, spec) {
     case 'bigote': w = spec.w * ed * mw; y = ey + 0.62 * ed - p * w * 0.5; break;
     case 'cuello': w = spec.w * hw * mw; y = neck - spec.dy * hw; break;
     case 'espalda': w = spec.w * hw * mw; y = neck - spec.dy * hw - 0.25 * p * w; break;
-    case 'alas': w = spec.w * hw * mw; y = neck - 0.55 * p * w; break;
+    case 'alas': w = spec.w * hw * mw; y = neck - 0.72 * hw * mw; break;
     case 'arco': w = spec.w * hw * mw; y = neck + 0.55 * hw - p * w; break;
     default: w = hw; y = top;
   }
@@ -76,7 +76,9 @@ export function mascota3dEl(especie, { acc = [], tam = 200, cabeza = false, clas
   const alto = cabeza ? 1 : 1.2, lado = cabeza ? 1.5 : 1.25;
   const cqw = (v) => `${((v / lado) * 100).toFixed(2)}cqw`;
   const x0 = A.ex - lado / 2;
-  const y0 = cabeza ? A.ey * r - 0.52 * lado : r - alto * lado + 0.02;
+  let y0 = cabeza ? A.ey * r - 0.52 * lado : r - alto * lado + 0.02;
+  // Vista de cuerpo: si un sombrero sobresale por arriba (animales altos), se sube la ventana para que no se corte
+  if (!cabeza) for (const s of Object.values(puestos)) if (!s.atras) y0 = Math.min(y0, lugar(null, A, s).y - 0.03 * lado);
   const capa = (s, z) => {
     const { x, y, w } = lugar(null, A, s);
     return h('img', { class: `pj3d__acc pj3d__acc--${s.k}`, src: `assets/accesorios/${s.k}.webp`, alt: '', draggable: 'false', decoding: 'async', style: { left: cqw(x), top: cqw(y), width: cqw(w), zIndex: z } });

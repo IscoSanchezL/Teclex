@@ -22,9 +22,9 @@ export function logo({ solo = false, grande = false } = {}) {
   }
   if (solo) {
     return h('span', { class: 'logo logo--icono' },
-      h('img', { class: 'logo__oficial logo__oficial--icono', src: LOGO_ICONO, alt: marca.nombre, width: 48, height: 20, decoding: 'async' }));
+      h('img', { class: 'logo__oficial logo__oficial--icono', src: LOGO_ICONO, alt: marca.nombre, width: 48, height: 24, decoding: 'async' }));
   }
-  const img = (src, extra) => h('img', { class: `logo__oficial ${extra}`, src, alt: extra.includes('claro') ? marca.nombre : '', 'aria-hidden': extra.includes('claro') ? null : 'true', width: 270, height: 40, decoding: 'async' });
+  const img = (src, extra) => h('img', { class: `logo__oficial ${extra}`, src, alt: extra.includes('claro') ? marca.nombre : '', 'aria-hidden': extra.includes('claro') ? null : 'true', width: 270, height: 38, decoding: 'async' });
   if (!grande) {
     return h('span', { class: 'logo logo--oficial' }, img(LOGO_OSCURO, 'logo__oficial--oscuro'), img(LOGO_CLARO, 'logo__oficial--claro'));
   }
@@ -34,5 +34,5 @@ export function logo({ solo = false, grande = false } = {}) {
       h('span', { class: 'logo-efecto__halo' }),
       h('span', { class: 'logo-efecto__chispas' }, [0, 1, 2, 3, 4, 5].map((i) => h('i', { style: { '--i': i } }))),
       h('span', { class: 'logo-efecto__brillo' })),
-    h('img', { class: 'logo__oficial logo__oficial--claro logo__oficial--grande', src: LOGO_CLARO, alt: marca.nombre, width: 420, height: 62, decoding: 'async' }));
+    h('img', { class: 'logo__oficial logo__oficial--claro logo__oficial--grande', src: LOGO_CLARO, alt: marca.nombre, width: 420, height: 61, decoding: 'async' }));
 }
